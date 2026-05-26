@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "499682525268",
+    "project_id": "pixel-app-e81ce",
+    "storage_bucket": "pixel-app-e81ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:499682525268:android:37e41bb7b82f31c492edc1",
+        "android_client_info": {
+          "package_name": "com.example.pixel_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnErOCF9PMmSjALH4aGvojYQMaMdQtDSc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
